@@ -15,7 +15,7 @@ Demo Store TZ was handling 50+ WhatsApp orders per day with no system.
 ### THE SOLUTION I BUILT IN 3 DAYS
 A complete back office system using Google Sheets + monday.com + WhatsApp Business
 
-#### 1. Order + Customer Support Tracker**
+#### 1. Order + Customer Support Tracker
 `templates/orders-tracker.xlsx`
 Tracks every order from "New" to "Delivered". Includes auto WhatsApp links.
 
